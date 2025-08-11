@@ -7,7 +7,7 @@ A simple ExpressJS + MongoDB backend for managing an inventory system.
 
     git clone "Rep url"
 
-    cd Simple Inventory Management System
+    cd Simple Inventory API
    
 2. Install dependencies:
 
